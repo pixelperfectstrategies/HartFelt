@@ -1,90 +1,117 @@
-<head>
-    <!-- Primary Meta Tags -->
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
-    <title>PPS | <?php echo $page = isset($_GET['p']) ? $_GET['p'] : 'Home'; ?></title>
-    <link rel="shortcut icon" href="<?php echo base_url ?>assets/images/favicon/favicon.ico" />
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Heartfelt Hospitality Pvt. Ltd.</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="Consulting Website Template Free Download" name="keywords">
+        <meta content="Consulting Website Template Free Download" name="description">
 
-    <?php if ($page == 'Home') : ?>
-        <meta name="title" content="<?php echo APP_TITLE; ?>">
-        <meta name="description" content="<?php echo APP_DESCRIPTION; ?>">
-        <meta name="keywords" content="Web Development Services, SEO Services, Digital Marketing Agency, Graphic Design Services, Website Design and Development, PPC Advertising, Social Media Marketing, Content Marketing, Custom Website Design, Search Engine Optimization (SEO), Branding and Graphic Design, Web Design Experts, Online Marketing Solutions, Email Marketing Campaigns, E-commerce Website Development, Responsive Web Design, SEO Web Development, Social Media Advertising, Conversion Rate Optimization, Website Traffic Growth">
+        <!-- Favicon -->
+     <link rel="icon" type="image/png" href="/assets/img/favicon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon/favicon.svg" />
+<link rel="shortcut icon" href="/assets/img/favicon/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="HFH" />
+<link rel="manifest" href="/assets/img/favicon/site.webmanifest" />
 
-        <!-- Open Graph / Facebook -->
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="<?php echo APP_NAME; ?>">
-        <meta name="author" content="<?php echo APP_OWNER; ?>">
-        <meta property="og:title" content="<?php echo APP_TITLE; ?>">
-        <meta property="og:description" content="<?php echo APP_DESCRIPTION; ?>">
-        <meta property="og:image" content="<?php echo base_url ?>assets/images/icon.png">
-
-        <!-- Twitter -->
-        <meta property="twitter:card" content="summary_large_image">
-        <meta property="twitter:url" content="<?php echo base_url ?>">
-        <meta property="twitter:title" content="<?php echo APP_TITLE; ?>">
-        <meta property="twitter:description" content="<?php echo APP_DESCRIPTION; ?>">
-        <meta property="twitter:image" content="<?php echo base_url ?>assets/images/icon.png">
-
-        <!-- For All -->
-        <meta name="robots" content="index, follow">
-        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-        <meta name="language" content="English">
-        <meta name="author" content="<?php echo APP_OWNER; ?>">
-        <meta name="copyright" content="Copyright &copy; <?php echo date('Y'); ?> <?php echo APP_NAME ?>."/>
-        <meta name="city" content="Lucknow, Gonda, Delhi"/>
-        <meta name="country" content="India (IN)"/>
-        <meta name="state" content="Uttar Pradesh (UP)"/>
-        <meta name="owner" content="<?php echo APP_OWNER; ?>"/> 
-
-        <!-- For Google -->
-        <meta name="googlebot" content="index, follow"/>
-        <meta name="googlebot" content="notranslate" />
-        <meta name="google" content="nopagereadaloud" />
-        <meta name="geo.region" content="IN-UP"><meta name="geo.placename" content="Lucknow, Gonda, Delhi">
-
-        <!-- For Cache -->
-        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-        <meta http-equiv="Pragma" content="no-cache" />
-        <meta http-equiv="Expires" content="0" />
-
-        <!-- For favicon -->
-        <link rel="icon" type="image/png" href="<?php echo base_url ?>assets/images/favicon/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="<?php echo base_url ?>assets/images/favicon/favicon.svg" />
-        <link rel="apple-touch-icon" sizes="180x180" href="<?php echo base_url ?>assets/images/favicon/apple-touch-icon.png" />
-        <meta name="apple-mobile-web-app-title" content="PPS" />
-        <link rel="manifest" href="<?php echo base_url ?>assets/images/favicon/site.webmanifest" />
-    <?php endif; ?>
+        <!-- Google Font -->
+        <link href="https://fonts.googleapis.com/css2?family=Lato&family=Oswald:wght@200;300;400&display=swap" rel="stylesheet">
         
-    <!-- Dependency Styles -->
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/bootstrap/css/bootstrap.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/fontawesome/css/all.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/select2/css/select2.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/flaticon/flaticon.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/wow/css/animate.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/page-piling/css/jquery.pagepiling.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/nivo-slider/css/nivo-slider.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/meanmenu/css/meanmenu.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/magnific-popup/css/magnific-popup.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/owl.carousel/css/owl.carousel.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/owl.carousel/css/owl.theme.default.min.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/slick/css/slick.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/slick/css/slick-theme.css" type="text/css">
+        <!-- CSS Libraries -->
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="assets/lib/animate/animate.min.css" rel="stylesheet">
+        <link href="assets/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
 
-    <!-- Site Stylesheet -->
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/css/app.css" type="text/css">
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/css/style.css" type="text/css">
-    <!-- Animation Stylesheet -->
-    <link rel="stylesheet" href="<?php echo base_url ?>assets/dependencies/animation-css/animation-css.css" type="text/css">
+        <!-- Template Stylesheet -->
+        <link href="assets/css/style.css" rel="stylesheet">
 
-    <!-- Google Web Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet">
 
-    <?php if ($page == 'Contact' || 'Career') : ?>
-        <!-- Include SweetAlert2 CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.0/dist/sweetalert2.min.css" rel="stylesheet">
-        <!-- Include SweetAlert2 JS -->
-        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.0/dist/sweetalert2.min.js"></script>
-    <?php endif; ?>
-</head>
+    </head>
+
+    <body>
+        <!-- Preloader Start -->
+        <div id="preloader">
+            <div class="preloader-inner">
+                <div class="preloader-spinner">
+                    <img src="assets/img/logo/icon.png" alt="Heartfelt Hospitality Icon" class="preloader-logo-in-spinner">
+                </div>
+            </div>
+        </div>
+        <!-- Preloader End -->
+        <script>
+        // Hide preloader when page is fully loaded
+        window.addEventListener('load', function() {
+            var preloader = document.getElementById('preloader');
+            if (preloader) {
+                preloader.style.opacity = '0';
+                setTimeout(function() { preloader.style.display = 'none'; }, 500);
+            }
+        });
+        </script>
+        <!-- Top Bar Start -->
+        <div class="top-bar d-none d-md-block">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="top-bar-left">
+                            <div class="text">
+                                <i class="fa fa-map-marker-alt"></i>
+                                <p>IIM Rd, Madiyanva, Lucknow,Uttar Pradesh - 226021</p>
+                            </div>
+                            <div class="text">
+                                <i class="fa fa-envelope"></i>
+                                <p><a href="mailto:contact@heartfelthospitality.com" class="text-white">contact@heartfelthospitality.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="top-bar-right">
+                            <div class="social">
+                                <a href=""><i class="fab fa-twitter"></i></a>
+                                <a href=""><i class="fab fa-facebook-f"></i></a>
+                                <a href=""><i class="fab fa-linkedin-in"></i></a>
+                                <a href=""><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Top Bar End -->
+
+        <!-- Nav Bar Start -->
+            <div class="navbar navbar-expand-lg bg-dark navbar-dark">
+            <div class="container-fluid">
+                <a href="index.php" class="navbar-brand"><img src="assets/img/logo/logo.png" alt=""></a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto">
+                        <a href="index.php" class="nav-item nav-link">Home</a>
+                        <a href="about.php" class="nav-item nav-link">About</a>
+                        <a href="comming-soon.php" class="nav-item nav-link">Team</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Services</a>
+                            <div class="dropdown-menu">        
+                                <a href="concept-planning.php" class="dropdown-item">Concept Planning</a>
+                                <a href="feasibility-study.php" class="dropdown-item">Feasibility Study</a>
+                                <a href="hotel-operator-search.php" class="dropdown-item">Hotel Operator Search</a>
+                                <a href="technical-assistance.php" class="dropdown-item">Technical Assistance</a>
+                                <a href="pre-opening.php" class="dropdown-item">Pre-opening</a>
+                                <a href="operations.php" class="dropdown-item">Operations</a>
+                                <a href="hotel-asset-management.php" class="dropdown-item">Hotel Asset Management</a>
+                                <a href="branding-marketing.php" class="dropdown-item">Branding &amp; Marketing</a>
+                            </div>
+                        </div>
+                        <a href="comming-soon.php" class="nav-item nav-link">Projects</a>
+                        <a href="comming-soon.php" class="nav-item nav-link">Portfolio</a>
+                        <a href="contact.php" class="nav-item nav-link">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Nav Bar End -->
